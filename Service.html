@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neatify</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/css/materialize.min.css">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <style>
+        .primary-bg {
+            background-color: #4c643b !important;
+        }
+
+        .primary-text {
+            color: #4c643b !important;
+        }
+
+        .secondary-bg  {
+            background-color:#f5f5dc !important; 
+        }
+
+        .secondary-text  {
+            color:#f5f5dc !important; 
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header id="Top">
+        <div class="navbar-fixed">
+            <nav class="white">
+                <div class="container">
+                    <a href="">
+                        <img class="responsive-img" width="75px" src="img/logo.png" alt="">
+                    </a>
+                    <a href="#mobile" class="sidenav-trigger right green-text text-darken-4">
+                        <i class="material-icons">menu</i>
+                    </a>
+                    <ul class="right hide-on-small-only ">
+                        <li><a class="green-text text-darken-4" href="Home.html"><strong>Home</strong></a></li>
+                        <li><a class="green-text text-darken-4" href="About us.html"><strong>About us</strong></a></li>
+                        <li><a class="green-text text-darken-4" href="Service.html"><strong>Service</strong></a></li>
+                        <li><a class="green-text text-darken-4" href="Contact us.html"><strong>Contact</strong></a></li>
+                        <li><a class="green-text text-darken-4" href="Home.html"><strong>Reviews</strong></a></li>
+                    </ul>
+                </div>
+            </nav>
+        </div>
+
+        <ul id="mobile" class="green darken-4 sidenav">
+            <li><a class="white-text" href="Home.html"><strong>Home</strong></a></li>
+            <li><a class="white-text" href="About us.html"><strong>About us</strong></a></li>
+            <li><a class="white-text" href="Service.html"><strong>Service</strong></a></li>
+            <li><a class="white-text" href="Contact us.html"><strong>Contact</strong></a></li>  
+            <li><a class="white-text" href="Home.html"><strong>Reviews</strong></a></li>     
+        </ul>
+<!--slider-->
+        <div class="slider">
+            <ul class="slides">
+                <li>
+                    <img class="responsive-img" src="img/clean1.jpg" alt="">
+                    <div class="caption left-align">
+                        <h3 class="green-text darken-4" ><strong>Your Space,Our Care!</strong></h3>
+                        <h5 class="green-text darken-4">Profssional,reliable and on-demand.Cleaning at your fingertips.</h5>
+                        <h5 class="green-text darken-4">Neatify your space,Simplify your life.</h5>
+                    </div>
+                </li>
+                <li><img class="responsive-img" src="img/clean2.jpg" alt="">
+                <div class="caption left-align">
+                        <h3 class="green-text darken-4">Your Space,Our Care!</h3>
+                        <h5 class="green-text darken-4">Neatify your space,Simplify your life.</h5>
+                        <h5 class="green-text darken-4">Profssional,reliable and on-demand.Cleaning at your fingertips.</h5>
+                    </div>
+                </li>
+                <li><img class="responsive-img" src="img/clean3.jpg" alt="">
+                <div class="caption left-align">
+                        <h3 class="green-text darken-4">Your Space,Our Care!</h3>
+                        <h5 class="green-text darken-4">Neatify your space,Simplify your life.</h5>
+                        <h5 class="green-text darken-4">Profssional,reliable and on-demand.Cleaning at your fingertips.</h5>
+                    </div>
+                </li>
+                <li><img class="responsive-img" src="img/clean4.jpg" alt="">
+                <div class="caption left-align">
+                        <h3 class="green-text darken-4">Your Space,Our Care!</h3>
+                        <h5 class="green-text darken-4">Neatify your space,Simplify your life.</h5>
+                        <h5 class="green-text darken-4">Profssional,reliable and on-demand.Cleaning at your fingertips.</h5>
+                        
+                    </div>
+                </li>
+                <li><img class="responsive-img" src="img/clean5.jpg" alt="">
+                <div class="caption left-align">
+                        <h3 class="green-text darken-4">Your Space,Our Care!</h3>
+                        <h5 class="green-text darken-4">Neatify your space,Simplify your life.</h5>
+                        <h5 class="green-text darken-4">Profssional,reliable and on-demand.Cleaning at your fingertips.</h5>
+                    </div>
+                </li> 
+            </ul>
+        </div>
+        </header>
+        <main>
+            <div class="container center-align">
+            <h5 class="primary-text">Welcome to Neatify,</h5>
+            <p>your trusted partner for professional cleaning services that bring sparkle and freshness to your home or office. We understand the importance of a clean, healthy environment whether it’s where you live, work, or relax. Our experienced team uses eco-friendly products and proven techniques to deliver exceptional results tailored to your needs. From routine maintenance to deep cleaning, we’re here to make your space shine, so you can focus on what matters most.</p> 
+        </div>
+
+        <h3 class="primary-text center-align" >What To Always Include</h3>
+
+
+            <div class="row">
+                <div class="col s12 l4">
+                    <img src="img/" alt="">
+                </div>
+            </div>
+        </main>
+
+
+
+
+
+
+
+
+        <script src="https://code.jquery.com/jquery-3.7.1.js" integrity="sha256-eKhayi8LEQwp4NKxN+CfCh+3qOVUtJn3QNZ0TciWLP4=" crossorigin="anonymous"></script>        
+<script src="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/js/materialize.min.js"></script>
+<script>
+    $(document).ready(function(){
+        $('.sidenav').sidenav();
+        $('.slider').slider({
+            indicators: false,
+            height: 700,
+            transition: 500,
+            interval: 3000
+        });
+        $('.parallax').parallax();
+    });
+</script>
+</body>
+</html>
+
